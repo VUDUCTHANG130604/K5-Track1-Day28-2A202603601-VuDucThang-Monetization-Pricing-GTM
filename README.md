@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Vũ Đức Thắng
+- Mã học viên: 2A202603601
+- Lớp: L3A
+- Bài đã chọn: A. Trợ lý tư vấn buổi tối cho trung tâm tiếng Anh
+- Link Google Sheet (quyền xem): Không dùng Google Sheets (đã làm bằng Excel). 
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ/giám đốc trung tâm (giả định) trả 6.000đ cho mỗi hội thoại AI tự giải quyết; 2.100/3.000 hội thoại theo containment 70% của đề A.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có trong mô hình đề A: chi phí/job hoàn thành 1.821đ, giá 6.000đ, biên lãi gộp 69,7%; containment tối thiểu 53,1% so với 70% giả định.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Partner-led qua EduManager, CAC budget 105.319.296đ so với chi phí bán 25.000.000đ (4,2 lần), biên sau chia 56,7%; eval và điều khoản dữ liệu còn phải xác minh.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Chưa có người đọc thật; AI đã mô phỏng phản biện nhưng không thay thế test với bạn cùng lớp.
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Chưa xác minh với người đọc thật.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| AI mô phỏng hỏi: 70% là containment hay tỷ lệ đặt lịch? 324 triệu học phí có phải doanh thu do AI tạo? | Làm rõ 70% là giả định containment; 324 triệu là học phí dự kiến, chưa có attribution. | 
